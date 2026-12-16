@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/ShyamsundarMankad-12/Leetode/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/ShyamsundarMankad-12/Leetode/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/ShyamsundarMankad-12/Leetode/tree/master/0901-online-stock-span) |
 ## Binary Search
 |  |
 | ------- |
@@ -224,8 +225,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/ShyamsundarMankad-12/Leetode/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/ShyamsundarMankad-12/Leetode/tree/master/0901-online-stock-span) |
 ## Geometry
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/ShyamsundarMankad-12/Leetode/tree/master/0836-rectangle-overlap) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ShyamsundarMankad-12/Leetode/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ShyamsundarMankad-12/Leetode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
